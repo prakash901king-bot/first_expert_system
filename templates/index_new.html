@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anime Expert | Recommendation System</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Expert System Development</p>
+          <h1>🎌 Anime Expert</h1>
+          <p class="hero-copy">
+            A rule-based recommendation system built with HTML, CSS, JavaScript, Python, and SQLite.
+          </p>
+        </div>
+        <div class="stats-card">
+          <h3>Knowledge Base</h3>
+          <p><strong id="knowledge-count">18</strong> anime entries</p>
+          <p><strong id="rules-count">9</strong> inference rules</p>
+        </div>
+      </header>
+
+      <main class="grid">
+        <section class="panel form-panel">
+          <h2>Your Preferences</h2>
+          <form id="recommend-form">
+            <label>
+              <span>Genre</span>
+              <select name="genre">
+                <option value="">Any genre</option>
+                <option value="Action">Action</option>
+                <option value="Romance">Romance</option>
+                <option value="Fantasy">Fantasy</option>
+                <option value="Mystery">Mystery</option>
+                <option value="Comedy">Comedy</option>
+                <option value="Drama">Drama</option>
+                <option value="Sports">Sports</option>
+              </select>
+            </label>
+
+            <label>
+              <span>Mood</span>
+              <select name="mood">
+                <option value="">Any mood</option>
+                <option value="Dark">Dark</option>
+                <option value="Chill">Chill</option>
+                <option value="Emotional">Emotional</option>
+                <option value="Inspiring">Inspiring</option>
+                <option value="Funny">Funny</option>
+                <option value="Intense">Intense</option>
+              </select>
+            </label>
+
+            <label>
+              <span>Theme</span>
+              <select name="theme">
+                <option value="">Any theme</option>
+                <option value="Growth">Growth</option>
+                <option value="Friendship">Friendship</option>
+                <option value="Love">Love</option>
+                <option value="Survival">Survival</option>
+                <option value="Freedom">Freedom</option>
+              </select>
+            </label>
+
+            <label>
+              <span>Format</span>
+              <select name="format">
+                <option value="">Any format</option>
+                <option value="TV">TV</option>
+                <option value="Movie">Movie</option>
+              </select>
+            </label>
+
+            <label>
+              <span>Watch Time</span>
+              <select name="watch_time">
+                <option value="">Any length</option>
+                <option value="Short">Short</option>
+                <option value="Medium">Medium</option>
+                <option value="Long">Long</option>
+              </select>
+            </label>
+
+            <button type="submit" class="btn-submit">Run Expert System</button>
+          </form>
+        </section>
+
+        <section class="panel results-panel">
+          <h2>Recommendations</h2>
+          <div id="results" class="recommendation-list">
+            <div class="empty-state">
+              <p>Select your preferences and click Run Expert System to get anime recommendations.</p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="/app.js"></script>
+  </body>
+</html>
